@@ -1,7 +1,3 @@
-# [Миры] Описание работы Редактора карт - Редактор карт - Absolute Play
-О редакторе карт на Absolute Play DM
-------------------------------------
-
 ![xch8pLwsviE.jpg?size=1080x633&quality=96](https://sun9-35.userapi.com/impf/JRTKrciKdQe8xiadcF9HlAoXI6xhG6U0fhMuiw/xch8pLwsviE.jpg?size=1080x633&quality=96&sign=c7fe2c93a04920b3e360b8fb7cb7fe2a&type=album)
 
 Внутриигровой редактор карт позволяет любому игроку создать уникальный мир, и построить в нем свою карту используя стандартные объекты [GTA:SA](https://dev.prineside.com/gtasa_samp_model_id/) и [SA:MP.](https://dev.prineside.com/ru/gtasa_samp_model_id/tag/2-sa-mp/) И все это прямо из игры, без использования дополнительных утилит! Заниматься маппингом очень увлекательно, а благодаря простому интерфейсу доступно каждому. 
