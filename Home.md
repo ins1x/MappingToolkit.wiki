@@ -1,4 +1,4 @@
-##### Welcome to the Mapping Toolkit wiki! The following description is in Russian, because it is the main language of the user base.
+_Welcome to the Mapping Toolkit wiki! The following description is in Russian, because it is the main language of the user base._
 
 Добро пожаловать на Wiki по маппингу и инструменту Mapping Toolkit. Здесь вы можете найти полезную информацию по внутриигровому маппингу в SA:MP.
 
