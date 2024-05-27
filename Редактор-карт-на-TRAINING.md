@@ -75,4 +75,4 @@
 ### Полезная информация
 
 Смотрите так же: 
-- [Гайд по мапингу от EnDed](https://forum.training-server.com/d/19692-gayd-po-mapingu)
+- [Гайд по маппингу от EnDed](https://forum.training-server.com/d/19692-gayd-po-mapingu)
