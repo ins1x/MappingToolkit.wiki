@@ -6,6 +6,8 @@ _Welcome to the Mapping Toolkit wiki! The following description is in Russian, b
 
 * [FAQ по MappingToolkit](https://github.com/ins1x/MappingToolkit/wiki/FAQ-%D0%BF%D0%BE-MappingToolkit)  
 
+* [Конфигурация](https://github.com/ins1x/MappingToolkit/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
+
 * [Описание работы редактора карт на Absolute Play](https://github.com/ins1x/AbsEventHelper/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80%D0%B0-%D0%BA%D0%B0%D1%80%D1%82)
 
 * [Редактор карт Absolute Play FAQ](https://github.com/ins1x/AbsEventHelper/wiki/%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80-%D0%BA%D0%B0%D1%80%D1%82-FAQ)
