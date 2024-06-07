@@ -52,4 +52,7 @@
 Попробуйте скачать актуальную версию скрипта с гита. Если скрипт работал ранее корректно, то попробуйте удалить конфиг ( moonloader/config/mappingtoolkit.ini ) и перезапустить игру. Если скрипт все же не запустился, в папке moonloader есть файл moonloader.log с информацией о проблеме. 
 
 ### Скрипт запускается появляется надпись Mapping Toolkit. "Открыть меню: ALT + X" и меню не открывается?
-Это может быть связано с конфликтом imgui и ваших модов на графику таких как ENB. Попробуйте обновить [imgui](https://luarocks.org/modules/fyp/moon-imgui) до последней версии https://www.blast.hk/threads/19292/post-1484511.
+Это может быть связано с конфликтом imgui и ваших модов на графику таких как ENB. Попробуйте обновить [imgui](https://luarocks.org/modules/fyp/moon-imgui) до последней версии https://www.blast.hk/threads/19292/post-1484511. 
+
+### Ошибка Modelsdata not found. Re-install script
+Вам нужно переустановить скрипт, у вас отсутствует файл Modelsdata в папке moonloader/resource/mappingtoolkit. 
