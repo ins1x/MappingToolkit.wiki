@@ -1,7 +1,5 @@
 _Welcome to the Mapping Toolkit wiki! The following description is in Russian, because it is the main language of the user base._
 
-Добро пожаловать на Wiki по маппингу и инструменту Mapping Toolkit. Здесь вы можете найти полезную информацию по внутриигровому маппингу в SA:MP.
-
 ![LOGO](https://i.imgur.com/QvaGLC9.png)
 
 * [FAQ по MappingToolkit](https://github.com/ins1x/MappingToolkit/wiki/FAQ-%D0%BF%D0%BE-MappingToolkit)  
