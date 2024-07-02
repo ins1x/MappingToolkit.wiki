@@ -53,7 +53,10 @@
 Это может быть связано с конфликтом imgui и ваших модов на графику таких как ENB. Попробуйте обновить [imgui](https://luarocks.org/modules/fyp/moon-imgui) до последней версии https://www.blast.hk/threads/19292/post-1484511. 
 
 ### Появляется ошибка: not found. Re-install script
-Вам нужно переустановить скрипт, у вас отсутствуют файлы данных в папке **moonloader/resource/mappingtoolkit/modules**. 
+Вам нужно переустановить скрипт, у вас отсутствуют файлы данных в папке **moonloader/resource/mappingtoolkit/modules**.  
+
+### Не работает переключение камеры на V, камера не приближается словно зафиксирована.  
+Нужно отключить изменение дистанции камеры игрока в меню, либо через конфиг **usecustomcamdist = false**.  
 
 ### Квадратики вместо букв, что делать?
 [FYP написал:](https://www.blast.hk/goto/post?id=979389)
