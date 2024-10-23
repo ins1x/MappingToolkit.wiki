@@ -1,6 +1,6 @@
 _Welcome to the Mapping Toolkit wiki! The following description is in Russian, because it is the main language of the user base._
 
-![LOGO](https://i.imgur.com/QvaGLC9.png)
+![LOGO](https://i.imgur.com/jgMJF7e.png)
 
 * [FAQ по MappingToolkit](https://github.com/ins1x/MappingToolkit/wiki/FAQ-%D0%BF%D0%BE-MappingToolkit)  
 
