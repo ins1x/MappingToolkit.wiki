@@ -47,7 +47,7 @@
 - Если скрипт все же не запустился, в папке moonloader есть файл moonloader.log с информацией о проблеме. 
 - Убедитесь, что проблему вызывает именно MappingToolkit. Проверьте MappingToolkit на работоспособность без всех lua-скриптов, ASI и SF плагинов.
 - В крайнем случае попробуйте поменять вашу сборку на другую без дополнительных модов и скриптов.
-В случае если ничего не решилось - опишите проблему в [этой теме](https://forum.training-server.com/d/19708-luamappingtoolkit/) и прикрепите файл "moonloader.log" (находится в папке moonloader в корне игры).
+- В случае если проблема не решилась - опишите проблему в [этой теме](https://forum.training-server.com/d/19708-luamappingtoolkit/) и прикрепите файл "moonloader.log" (находится в папке moonloader в корне игры). Информация о вашей версии SAMPFUNCS, CLEO, Moonloader тоже будет полезной.
 
 ### module _modulename_ not found:
 У вас не установлены все необходимые модули для работы. Если название модуля содержит `socket, http, requests`, то вам необходимо установить модуль [requests](https://github.com/JakobGreen/lua-requests) или отключить проверку обновлений `checkupdates=false`в [файле конфигурации](https://github.com/ins1x/MappingToolkit/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F). Скачать все необходимые библиотеки можно в репозитории [sa-essentials](https://github.com/ins1x/sa-essentials)
