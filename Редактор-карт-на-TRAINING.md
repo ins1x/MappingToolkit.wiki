@@ -91,5 +91,5 @@
 ### Полезная информация
 
 Смотрите так же: 
-- [Гайд по маппингу от EnDed](https://forum.training-server.com/d/19692-gayd-po-mapingu)
+- [Гайд по маппингу от EnDed](https://forum.training-server.com/d/20571-rukovodstvo-po-mappingu)
 - [Mapping Guide on qxlies](https://forum.training-server.com/d/20060-mapping-guide)
