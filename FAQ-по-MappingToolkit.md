@@ -10,9 +10,9 @@
 > Можно использовать и более новые версии клиента и sampfuncs
 
 Зависимости Moonloader:
-* lua imgui - https://www.blast.hk/threads/19292/
-* lib.samp.events - https://github.com/THE-FYP/SAMP.Lua
-* lua-requests - https://luarocks.org/modules/jakeg/lua-requests
+* [lua imgui](https://www.blast.hk/threads/19292/)
+* [lib.samp.events](https://github.com/THE-FYP/SAMP.Lua)
+* [lua-requests](https://luarocks.org/modules/jakeg/lua-requests)
 
 > модуль **lua-requests** используется только для проверки версий, поэтому установка этого модуля необязательна для работы скрипта
 
@@ -20,23 +20,21 @@
 На данный момент эксклюзивно для TRAINING-SANDBOX. Может частично работать и на других проектах, но часть функционала будет недоступна.
 Перед его использованием убедитесь что его функционал не запрещен на вашем сервере!  
 
-Тулкит работает и может быть полезен на следующих серверах с возможностью создания виртуальных миров:
-- MovieServer Reloaded: 51.254.139.153:7777
-- SR-Team: samp.sr.team:1337
-- HackMySoftware cheating server: cheat.hackmysoftware.ru:7777
-- RSC: 82.208.17.10:27981
+Тулкит работает и может быть полезен на следующих серверах у которых есть возможность создания виртуальных миров:
+- **MovieServer Reloaded**: 51.254.139.153:7777
+- **SR-Team**: samp.sr.team:1337
+- **HackMySoftware cheating server**: cheat.hackmysoftware.ru:7777
+- **RSC**: 82.208.17.10:27981
+
+> Начиная с 4-й версии скрипта поддержка для серверов Absolute Play прекращена. 
+Использование некоторых функций может привести к попаданию вашего аккаунта в чит-мир!
 
 ### Почему нет авто-обновления?
 Функция авто-обновления не будет добавлена из соображений безопасности.
-В скрипте есть проверка наличия обновлений. Всегда можно скачать стабильную версию с удобных вам источников:  
+В скрипте есть проверка наличия обновлений. Всегда можно скачать стабильную версию с удобных вам источников:
+[GitHub](https://github.com/ins1x/MappingToolkit/releases), [Google Drive](https://drive.google.com/drive/folders/1v-LmqAgKGpYYeA1C7aT-rlODTa2OfulT?usp=drive_link), [Blast.hk](https://www.blast.hk/threads/220636/#post-1540364)
 
-- GitHub: https://github.com/ins1x/MappingToolkit/releases. 
-- Google Drive: https://drive.google.com/drive/folders/1v-LmqAgKGpYYeA1C7aT-rlODTa2OfulT?usp=drive_link
-- Blast.hk: https://www.blast.hk/threads/220636/#post-1540364 
-
-### Почему нет автологина?
-В скрипте не будет функций для взаимодействий с паролями и личными данными игроков.   
-Если вам это нужно, скачайте [автологин отдельным скриптом](https://github.com/ins1x/moonloader-scripts/tree/main/training-sandbox/training-autologin) под свою ответственность.
+## Функциональность
 
 ### Это мультичит?
 Нет это не мультичит, но тулкит содержит функции которые могут быть запрещены к использованию на вашем сервере.  
@@ -45,6 +43,10 @@
 ### Мне мешает конкретная функция скрипта, как ее отключить?
 Если в графическом интерфейсе нет отключения ненужной вам функции, посмотрите в конфиге `moonloader/config/mappingtoolkit.ini`.
 Подробно о конфигурационном файле [прочитать в Wiki](https://github.com/ins1x/MappingToolkit/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
+
+### Почему нет автологина?
+В скрипте не будет функций для взаимодействий с паролями и личными данными игроков.   
+Если вам это нужно, скачайте [автологин отдельным скриптом](https://github.com/ins1x/moonloader-scripts/tree/main/training-sandbox/training-autologin) под свою ответственность.
 
 ## Проблемы с запуском
 
@@ -63,7 +65,7 @@
 
 ### Скрипт запускается появляется надпись Mapping Toolkit. "Открыть меню: ALT + X" и меню не открывается?
 Это может быть связано с конфликтом imgui, и ваших модов на графику таких как ENB.  
-Попробуйте обновить [imgui](https://luarocks.org/modules/fyp/moon-imgui) до последней версии https://www.blast.hk/threads/19292/post-1484511. 
+Попробуйте обновить [imgui](https://luarocks.org/modules/fyp/moon-imgui) до [последней версии](https://www.blast.hk/threads/19292/post-1484511). 
 
 ### Появляется ошибка: not found. Re-install script
 Вам нужно переустановить скрипт, у вас отсутствуют необходимые [файлы данных](https://github.com/ins1x/MappingToolkit/tree/main/moonloader/resource/mappingtoolkit) в папке **moonloader/resource/mappingtoolkit/modules**.  
@@ -78,4 +80,4 @@
 
 ### Есть ли несовместимые моды, и совместим ли с mod_sa (s0beit)?
 С оригинальной версией mod_sa полностью совместим. Может конфликтовать с некоторыми графическими модами из-за использования imgui.  
-Если вы обнаружите такие скрипты либо моды, пожалуйста сообщите мне по [контактам указанным в профиле](https://github.com/ins1x)  
+Если вы обнаружите такие скрипты либо моды, пожалуйста сообщите мне по [контактам указанным в профиле](https://github.com/ins1x)   
