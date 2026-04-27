@@ -13,6 +13,7 @@
 * [lua imgui](https://www.blast.hk/threads/19292/)
 * [lib.samp.events](https://github.com/THE-FYP/SAMP.Lua)
 * [lua-requests](https://luarocks.org/modules/jakeg/lua-requests)
+* [fAwesome5](https://www.blast.hk/threads/111224/)
 
 > Модуль **lua-requests** используется только для проверки версий  
 Установка этого модуля необязательна для работы тулкита
